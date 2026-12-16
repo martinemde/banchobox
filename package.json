@@ -18,7 +18,7 @@
 		"build:data": "tsx scripts/build-database.ts"
 	},
 	"devDependencies": {
-		"@eslint/compat": "^1.4.1",
+		"@eslint/compat": "^2.0.0",
 		"@eslint/js": "^9.39.1",
 		"@fontsource/fira-mono": "^5.2.7",
 		"@lucide/lab": "^0.1.2",
