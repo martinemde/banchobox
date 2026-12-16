@@ -37,7 +37,7 @@
 		"@types/node": "^24.10.1",
 		"@vitest/browser": "^3.2.4",
 		"bits-ui": "^2.14.4",
-		"csv-parse": "^6.1.0",
+		"csv-parse": "^7.0.0",
 		"eslint": "^9.39.1",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.13.0",
